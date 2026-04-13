@@ -1,0 +1,163 @@
+<html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Italian Family Pizza - Philadelphia</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Italian Family Pizza</h1>
+    <p>Authentic Italian Pizza in the Heart of Philadelphia</p>
+  </header>
+
+  <main>
+
+    <section id="business-info">
+      <h2>Business Information</h2>
+      <p><strong>Name:</strong> Italian Family Pizza</p>
+      <p><strong>Address:</strong> 1701 Benjamin Franklin Pkwy, Philadelphia, PA 19103</p>
+      <p><strong>Phone:</strong> (215) 801-5198</p>
+      <p><strong>Hours:</strong> Opens 11 AM Monday - Sunday</p>
+      <p><strong>Price Range:</strong> $10-$20 per person</p>
+      <p>Dine-in · Takeout · No-contact Delivery</p>
+    </section>
+
+    <section id="menu">
+      <h2>Our Pizza Menu</h2>
+
+      <h3>Pizza Flavors</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Pizza</th>
+            <th>Description</th>
+            <th>12" Small</th>
+            <th>24" Large</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Cheese</td>
+            <td>Classic cheese pizza</td>
+            <td>$12.50</td>
+            <td>$30.00</td>
+          </tr>
+          <tr>
+            <td>Tomato Pie</td>
+            <td>Homemade red sauce, Olive Oil and Pecorino</td>
+            <td>$12.50</td>
+            <td>$30.00</td>
+          </tr>
+          <tr>
+            <td>Margherita</td>
+            <td>Homemade red sauce, Fresh wet mozzarella and basil</td>
+            <td>$15.00</td>
+            <td>$38.00</td>
+          </tr>
+          <tr>
+            <td>White</td>
+            <td>Mozzarella, ricotta and Olive Oil</td>
+            <td>$13.00</td>
+            <td>$31.00</td>
+          </tr>
+          <tr>
+            <td>The Meatball</td>
+            <td>Homemade Beef, Pork and Veal meatballs</td>
+            <td>$15.00</td>
+            <td>$40.00</td>
+          </tr>
+          <tr>
+            <td>The Sicilian</td>
+            <td>One size 16" Thick dough, mozzarella and homemade red sauce</td>
+            <td colspan="2">$20.00 + $3.50 per topping</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>Toppings</h3>
+      <p>Small: $2.50 each | Large: $4.75 each</p>
+      <ul>
+        <li>Sweet sausage</li>
+        <li>Pepperoni</li>
+        <li>Fresh mushrooms</li>
+        <li>Green bell peppers</li>
+        <li>Onions</li>
+        <li>Roasted red peppers</li>
+        <li>Hot cherry peppers</li>
+        <li>Black olives</li>
+        <li>Kalamatta olives</li>
+        <li>Fresh minced garlic</li>
+        <li>Ricotta cheese</li>
+        <li>Anchovies</li>
+        <li>Clams</li>
+        <li>Fresh basil</li>
+        <li>Artichoke</li>
+        <li>Extra cheese</li>
+      </ul>
+
+      <h3>Customer Review Photos</h3>
+      <div class="photo-grid">
+        <img
+          src="https://lh3.googleusercontent.com/geougc-cs/ABOP9pumdUMWKRrCeP3eGLNkbLijWDm-pe7MjiPPPfgoOK2aFUxUkh5cTv7AMBB2ogTM1h8WetyouTUJ_e39AAoWX8vYDys_IyF2b0lkpus-xapcS293T0vhKPkaAqzMRlStUp8Pq-udJui3xMyN=s3008-w3008-h1668-rw"
+          alt="Customer review photo of pizza at Italian Family Pizza"
+        />
+        <img
+          src="https://lh3.googleusercontent.com/geougc-cs/ABOP9pv5cioy2wEkT2lL8SM-7Ri1OHKFGvxjBH-Oeh_0MVq74XkmzYymq5n4CzSoDYdmS8VCRtCJni042Hi_CEiGKNKHuH35Dx3-e1nPxAyfAbPQfJn458B0CDwEJ3LaWeCwuhpv2vi2LPPt_Rxf=s3008-w3008-h1668-rw"
+          alt="Customer review photo of food at Italian Family Pizza"
+        />
+      </div>
+
+    </section>
+
+    <section id="order">
+      <h2>Order a Pizza</h2>
+      <form>
+        <label for="firstname">First Name:</label>
+        <input type="text" id="firstname" name="firstname"
+               placeholder="Your first name" required />
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone"
+               placeholder="(215) 000-0000" required />
+
+        <label for="address">Delivery Address:</label>
+        <input type="text" id="address" name="address"
+               placeholder="Your delivery address" required />
+
+        <label for="pizza">Choose Your Pizza:</label>
+        <select id="pizza" name="pizza">
+          <option>Cheese - $12.50 Small / $30.00 Large</option>
+          <option>Tomato Pie - $12.50 Small / $30.00 Large</option>
+          <option>Margherita - $15.00 Small / $38.00 Large</option>
+          <option>White - $13.00 Small / $31.00 Large</option>
+          <option>The Meatball - $15.00 Small / $40.00 Large</option>
+          <option>The Sicilian - $20.00</option>
+        </select>
+
+        <label for="size">Size:</label>
+        <select id="size" name="size">
+          <option>Small (12")</option>
+          <option>Large (24")</option>
+        </select>
+
+        <button type="submit">Place Order</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer id="footer">
+    <p>2026 Italian Family Pizza · Philadelphia, PA</p>
+    <p>
+      <a href="https://github.com/basiramuniri"
+         target="_blank" rel="noopener">
+        View My GitHub Profile
+      </a>
+    </p>
+  </footer>
+
+</body>
+</html>
